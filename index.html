@@ -645,13 +645,14 @@ body{color:var(--avorio);font-family:var(--b);overflow-x:hidden;-webkit-font-smo
 /* S01 apertura: lockup 56u, margini 22u */
 .x-hero .lk{position:absolute;left:calc(var(--u)*22);width:calc(var(--u)*56);top:50%;transform:translateY(-50%)}
 
-/* S02 concept: titolo x7 y6, testo x57 w37 in basso */
-.x-concept h2{position:absolute;left:var(--margin-x);top:var(--margin-y);color:var(--avorio);font-weight:900}
-.x-concept h2 em{font-style:normal;color:var(--rosa)}
-.x-concept .c{position:absolute;left:calc(var(--u)*57);width:calc(var(--u)*37);bottom:var(--margin-y)}
-.x-concept .b-l{color:var(--avorio)}
-.x-concept .b-l .accent{color:var(--rosa)}
-.x-concept .b-s{margin-top:calc(var(--u)*1.4)}
+/* S02 concept: niente titolo. Etichetta x7 y6; descrizione IT x7 w42 e EN x57 w37, allineate in basso */
+.x-concept .label{position:absolute;left:var(--margin-x);top:var(--margin-y);color:var(--rosa)}
+.x-concept .it{position:absolute;left:var(--margin-x);width:calc(var(--u)*42);bottom:var(--margin-y);color:var(--avorio)}
+.x-concept .it .accent{color:var(--rosa)}
+.x-concept .en{position:absolute;left:calc(var(--u)*57);width:calc(var(--u)*37);bottom:var(--margin-y);color:var(--avorio)}
+.x-concept p+p{margin-top:calc(var(--u)*1.4)}
+.x-concept p{text-wrap:pretty}
+.x-concept .accent{white-space:nowrap}
 
 /* S03 costruzione: logo 60u centrato, linee 9s */
 .x-cons .lgbox{position:absolute;left:calc(var(--u)*20);width:calc(var(--u)*60);top:50%;transform:translateY(-50%)}
@@ -759,9 +760,15 @@ body{color:var(--avorio);font-family:var(--b);overflow-x:hidden;-webkit-font-smo
 </section>
 
 <section class="sec green x-concept" aria-label="Concept">
-  <h2 class="t-l">Parla<br><em>sottovoce.</em></h2>
-  <div class="c"><p class="b-l">Il tram al mattino: ci si ferma, si scende, <b class="accent">si rallenta.</b></p>
-  <p class="b-s">The morning tram: you stop, step off, slow down.</p></div>
+  <p class="label">Brand identity · B&amp;B a NoLo, Milano</p>
+  <div class="it">
+    <p class="b-l">NoLo80 è un B&amp;B a NoLo, davanti al Parco Trotter: due camere su due livelli, fino a sei ospiti, e due padroni di casa, Giovanna e Francesco.</p>
+    <p class="b-l">L’identità nasce da un’immagine: il tram al mattino. Ci si ferma, si scende, <b class="accent">si rallenta.</b> Il tono è sottovoce, ironico e accogliente. Parla come un biglietto del tram e accompagna l’ospite dalla porta alla colazione, fino alla webapp del soggiorno.</p>
+  </div>
+  <div class="en">
+    <p class="b-s">NoLo80 is a B&amp;B in NoLo, Milan, facing Parco Trotter: two rooms on two floors, up to six guests, and two hosts, Giovanna and Francesco.</p>
+    <p class="b-s">The identity starts from one image: the morning tram. You stop, step off, slow down. The voice is quiet, wry and welcoming. It speaks like a tram ticket and walks guests from the front door to breakfast, all the way to the web app they use during their stay.</p>
+  </div>
 </section>
 
 <section class="sec ivory x-cons" aria-label="Costruzione">
